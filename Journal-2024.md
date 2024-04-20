@@ -11,7 +11,7 @@
      sudo apt install nvidia-cuda-toolkit
      nvcc --version
      ```
-   - Installing PyTorch: https://pytorch.org/get-started/locally
+   - Installing PyTorch: [PyTorch / getting started](https://pytorch.org/get-started/locally), [Stack Overflow](https://stackoverflow.com/a/73555524)
      ```shell
-     conda install pytorch torchvision torchaudio pytorch-cuda=11.5 -c pytorch -c nvidia
+     conda install pytorch torchvision torchaudio cudatoolkit -c pytorch -c nvidia -c conda-forge
      ```
