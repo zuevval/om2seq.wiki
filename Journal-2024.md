@@ -13,5 +13,5 @@
    - Installing PyTorch: [PyTorch / getting started](https://pytorch.org/get-started/locally), [Stack Overflow](https://stackoverflow.com/a/73555524) (3.34 GB)
      ```shell
      conda install pytorch torchvision torchaudio cudatoolkit -c pytorch -c nvidia -c conda-forge
-     sudo apt install graphviz && pip install torchviz  # well, it broke typing-extensions (installed 4.11 instead of 4.5 required for pytorch)
+     sudo apt install graphviz && pip install torchviz  # for visualizing; well, it broke typing-extensions (installed 4.11 instead of 4.5 required for pytorch)
      ```
