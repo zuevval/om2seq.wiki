@@ -1,6 +1,5 @@
 # April
-## Apr 20, 2024 (Sun)
-
+## Apr 20, 2024 (Sat)
 - Watching [Глубокое погружение в Attention is all you need](https://www.youtube.com/watch?v=UNsp2bNB5VA) (watched till end 2 days ago)
 - Reading
    - Charlie Lemann: [Visualizing Softmax](https://charlielehman.github.io/post/visualizing-tempscaling/)
