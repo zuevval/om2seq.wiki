@@ -15,3 +15,8 @@
      conda install pytorch torchvision torchaudio cudatoolkit -c pytorch -c nvidia -c conda-forge
      sudo apt install graphviz && pip install torchviz  # for visualizing; well, it broke typing-extensions (installed 4.11 instead of 4.5 required for pytorch)
      ```
+- Extra
+   - Intro to LLMs by Andrej Karpathy
+       - 2 levels of fine-tuning: (a) q+a, (b) selecting the best model answer
+       - model performance in next word guessing is well predictable based of N (number of parameters) and D (amount of documents seen during the training)
+       - System 1 + System 2 thinking
