@@ -13,5 +13,5 @@
      ```
    - Installing PyTorch: https://pytorch.org/get-started/locally
      ```shell
-    conda install pytorch torchvision torchaudio pytorch-cuda=11.5 -c pytorch -c nvidia
+     conda install pytorch torchvision torchaudio pytorch-cuda=11.5 -c pytorch -c nvidia
      ```
