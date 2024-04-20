@@ -1,0 +1,17 @@
+# April
+## Apr 20, 2024 (Sun)
+
+- Watching [Глубокое погружение в Attention is all you need](https://www.youtube.com/watch?v=UNsp2bNB5VA) (watched till end 2 days ago)
+- Reading
+   - Charlie Lemann: [Visualizing Softmax](https://charlielehman.github.io/post/visualizing-tempscaling/)
+   - Sebastian Raschka: [Understanding and coding the Self-attention mechanism of LLMs from scratch](https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html)
+- Coding
+   - Installing NVIDIA toolkit: [how to find the nvidia cuda version](https://www.cyberciti.biz/faq/how-to-find-the-nvidia-cuda-version/)
+     ```shell
+     sudo apt install nvidia-cuda-toolkit
+     nvcc --version
+     ```
+   - Installing PyTorch: https://pytorch.org/get-started/locally
+     ```shell
+    conda install pytorch torchvision torchaudio pytorch-cuda=11.5 -c pytorch -c nvidia
+     ```
