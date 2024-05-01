@@ -24,3 +24,4 @@
 ### May 01, 2024
 - TeX
     - [Updating TexLive on Ubuntu (github.io)](https://puttym.github.io/update-texlive) - TBD return later when at home on WiFi
+    - writing report
