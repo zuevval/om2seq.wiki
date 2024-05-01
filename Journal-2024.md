@@ -21,7 +21,7 @@
        - model performance in next word guessing is well predictable based of N (number of parameters) and D (amount of documents seen during the training)
        - System 1 + System 2 thinking
 ## May
-### May 01, 2024
+### May 01, 2024 (Wed)
 - TeX
     - [Updating TexLive on Ubuntu (github.io)](https://puttym.github.io/update-texlive) - TBD return later when at home on WiFi
     - writing report
