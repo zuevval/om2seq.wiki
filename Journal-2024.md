@@ -25,3 +25,5 @@
 - TeX
     - [Updating TexLive on Ubuntu (github.io)](https://puttym.github.io/update-texlive) - TBD return later when at home on WiFi
     - writing report
+- Reading
+    - [Analysis of Hi-C data for discovery of structural variations in cancer (Hi-C Breakfinder article)](Analysis of Hi-C data for discovery of structural variations in cancer)
