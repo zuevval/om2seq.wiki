@@ -26,4 +26,5 @@
     - [Updating TexLive on Ubuntu (github.io)](https://puttym.github.io/update-texlive) - TBD return later when at home on WiFi
     - writing report
 - Reading
-    - [Analysis of Hi-C data for discovery of structural variations in cancer (Hi-C Breakfinder article)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9890901/)
+    - [Analysis of Hi-C data for discovery of structural variations in cancer (Hi-C Breakfinder article, 2022)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9890901/)
+    - [Hi-C as a tool for precise detection and characterisation of chromosomal rearrangements and copy number variation in human tumours (2017)](https://link.springer.com/article/10.1186/s13059-017-1253-8)
