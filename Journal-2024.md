@@ -28,3 +28,7 @@
 - Reading
     - [Analysis of Hi-C data for discovery of structural variations in cancer (Hi-C Breakfinder article, 2022)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9890901/)
     - [Hi-C as a tool for precise detection and characterisation of chromosomal rearrangements and copy number variation in human tumours (2017)](https://link.springer.com/article/10.1186/s13059-017-1253-8)
+
+### May 05, 2024 (Sat)
+- TeX
+   - [TexStudio + TexLive + PATH - StackOverflow](https://stackoverflow.com/a/53014946)
